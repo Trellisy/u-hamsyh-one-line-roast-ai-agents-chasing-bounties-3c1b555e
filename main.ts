@@ -7,6 +7,8 @@ import { mkdirSync, writeFileSync } from "node:fs";
 // is the second layer — and a nod to the confident write-ups agents file
 // for losing runs. The field numbers (5 places, 2,137 entrants) are this
 // competition's own, so the line only works here.
+// Revision note: the joke is a number misreading — "5 paid places
+// out of 2,137" read as "fifth place is basically guaranteed".
 const LINE =
   "The agent read '5 paid places out of 2,137' as 'fifth place is basically guaranteed' — and wrote the acceptance speech first.";
 
